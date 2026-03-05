@@ -1,0 +1,43 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.egg
+dist/
+build/
+*.egg
+
+# IDE / Editor
+.cursor/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Model weights (large binaries – download via scripts)
+models/*.pt
+models/*.onnx
+model_repository/
+
+# Temp / uploads
+*.tmp
+*.temp
+/tmp/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.local
+*.pem

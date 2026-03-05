@@ -1,0 +1,9 @@
+ultralytics>=8.3.0          # YOLO26n + YOLOv8 + BoT-SORT tracker
+onnxruntime>=1.17.0         # CPU inference (or onnxruntime-silicon for Mac GPU)
+opencv-python>=4.9.0        # frame reading, pixelation, Gaussian blur
+fastapi>=0.110.0            # async web framework
+uvicorn[standard]>=0.28.0   # ASGI server
+python-multipart>=0.0.9     # file upload support
+pytesseract>=0.3.10         # OCR for text extraction
+Pillow>=10.0.0              # image format handling
+numpy>=1.26.0               # array operations
